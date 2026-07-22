@@ -1,0 +1,461 @@
+:root {
+    --dark: #19191B;
+    --gray: #696871;
+    --purple: #5454D4;
+    --orange: #FF7143;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-padding: 80px;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "DM Sans", sans-serif;
+}
+
+.header {
+  padding-block: 30px;
+   position: fixed;
+   width: 100%;
+   background: white;
+   z-index: 999;
+   top: 0;
+}
+
+.header__container, .hero__container, .companies__container, .features__container,.mini-features__container,.subscription__container {
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+}
+
+.header__list {
+    display: flex;
+    list-style: none;
+    gap: 49px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header__list-item a {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0.47px;
+    color: var(--gray);
+    transition: color 0.3s;
+}
+
+.header__list-item.active a {
+    color: var(--dark);
+    border-bottom: 2px solid var(--purple);
+    padding-bottom: 10px;
+}
+
+.header__list-item:hover a {
+    color: var(--dark);
+}
+
+.header__button {
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: white;
+    padding: 19px 59px;
+    border-radius: 10px;
+    background-color: var(--orange); 
+    transition: all 0.3s ease;
+}
+
+.header__button:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(233, 68, 0, 0.32); 
+}
+
+main {
+    margin-top: 141px;
+}
+
+.hero {
+    padding-block: 70px;
+}
+
+.hero__container {
+    display: flex;           
+    justify-content: space-between;
+    align-items: center;     
+    gap: 50px;                
+    position: static;        
+}
+
+.hero__text {
+    max-width: 500px;
+}
+
+.hero__title {
+    font-size: 80px;
+    font-weight: 700;
+    padding: 0;          
+    letter-spacing: -2.5px; 
+    line-height: 77px;
+    color: var(--dark);
+    margin-bottom: 30px;
+}
+
+.hero__desc {
+    font-family: "Mulish", sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.63px;
+    line-height: 30px;
+    color: var(--gray);
+    margin-top: 0;
+    margin-bottom: 40px; 
+}
+
+
+.hero__actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.hero__button {
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: white;
+    padding: 19px 59px;
+    border-radius: 10px;
+    background-color: var(--purple);
+    transition: all 0.3s ease;
+}
+
+.hero__button:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(84, 84, 212, 0.3); 
+}
+
+
+.hero__scroll {
+    width: 60px;  
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #E7E7E7;
+    border-radius: 50%; 
+    transition: all 0.3s ease;
+    border-radius: 100px;
+}
+
+.hero__scroll:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.hero__image {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    position: static;
+    display: block;
+}
+
+.companies{
+    padding-block: 100px;
+
+}
+
+.companies__list{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.features {
+    padding-block: 100px; 
+}
+
+.features__container {
+    display: flex;
+    flex-direction: column; 
+    gap: 80px; 
+}
+
+.features__row {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 60px; 
+}
+
+
+.features__row:nth-child(2) {
+    flex-direction: row-reverse;
+}
+
+.features__image-box {
+    flex: 1; 
+    max-width:360px;
+}
+
+.features__image-box img {
+    width: 100%; 
+    display: block;
+}
+
+.features__content {
+    flex: 1; 
+    min-width: 559px;
+}
+
+.features__title{
+    font-size: 50px;
+    font-weight: 700;      
+    line-height: 57px;
+    color: var(--dark);
+    letter-spacing: -1.56px;
+    margin-bottom: 30px;
+
+}
+
+.features__desc{
+    font-size: 20px;
+    font-family: "Mulish", sans-serif;
+    letter-spacing: -0.63px;
+    color: var(--gray);
+}
+
+.features__link{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    display: inline-block;
+    margin-top: 30px;
+    min-width: 95px;
+    text-align: center;
+    color: var(--purple);
+    transition: all 0.3s ease;
+}
+
+.features__link:hover{
+    text-decoration: underline;
+}
+
+.mini-features{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.mini-features__container{
+    display: flex;
+    gap: 74px;
+    justify-content: space-around;
+    justify-content: center;
+}
+
+.mini-feature__icons{
+    max-height: 97px;
+    max-width: 151px;
+}
+
+.mini-features__title{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: -0.75px;
+    font-family: "DM Sans", sans-serif;
+    color: var(--dark);
+     margin-bottom: 20px
+}
+.mini-features__desc{
+    font-family: "Mulish", sans-serif;
+    line-height: 24px;
+    letter-spacing: -0.5px;
+    color: var(--gray);
+    font-size: 16px;
+
+}
+
+.subscription {
+    padding-block: 118px 158px;
+}
+
+.subscription__container {
+    display: flex;
+    flex-direction: column;
+    gap: 82px;
+}
+
+.subscription__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscription__title {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 70px;
+    color: var(--dark);
+    letter-spacing: -1.88px;
+}
+
+
+.subscription__tabs {
+    display: flex;
+    border: 5px solid #F7F7FB;
+    border-radius: 10px;
+    padding: 0; 
+    gap: 0; 
+}
+
+.subscription__tab {
+    flex: 1;               
+    text-align: center;   
+    padding-block: 17px;   
+    padding-inline: 60px;  
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    border: none;
+    background-color: #F7F7FB;
+    border-radius: 0;      
+    color: var(--dark);
+    cursor: pointer;
+    white-space: nowrap; 
+    cursor: pointer;
+}  
+
+.subscription__tab.active {
+    background-color: var(--purple);
+    border-radius: 10px 0 0 10px;
+    color: white;
+}
+
+.subscription__tab:last-child {
+    border-radius: 0 10px 10px 0; 
+}
+.subscription__plans{
+    display: grid;
+    grid-template-columns: 1fr 1.14fr 1fr;
+    gap: 17px;
+}
+
+.subscription_plan {
+    padding: 34px 23px 27px;
+    background-color: #F8F8F8;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.subscription_plan.active {
+    background-color: var(--orange);
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.subscription_plan.active .subscription__plan-title,
+.subscription_plan.active .subscription__plan-price,
+.subscription_plan.active .subscription__plan-features,
+.subscription_plan.active .subscription__plan-button {
+    color: white;
+}
+
+.subscription_plan.active .subscription__plan-button {
+    background-color: #9F3919;
+    color: white;
+}
+
+.subscription_plan.active:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 30px rgba(255, 113, 67, 0.5);
+}
+
+.subscription_plan.active .subscription__plan-button:hover {
+    transform: translateY(-3px);
+    background-color: #B8431D;
+    box-shadow: 0 5px 15px rgba(159, 57, 25, 0.3);
+}
+
+.subscription_plan:not(.active):hover {
+    background-color: var(--purple);
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(84, 84, 212, 0.3);
+}
+
+.subscription_plan:not(.active):hover .subscription__plan-title,
+.subscription_plan:not(.active):hover .subscription__plan-price,
+.subscription_plan:not(.active):hover .subscription__plan-features,
+.subscription_plan:not(.active):hover .subscription__plan-button {
+    color: white;
+}
+
+.subscription_plan:not(.active):hover .subscription__plan-button {
+    background-color: white;
+    color: var(--purple);
+}
+
+.subscription__plan-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gray);
+}
+
+.subscription__plan-price {
+    font-size: 60px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.subscription__plan-price span {
+    font-size: 28px;
+}
+
+.subscription__plan-features {
+    font-family: "Mulish", sans-serif; 
+    font-size: 17px; 
+    color: var(--gray);
+    line-height: 30px; 
+    margin-top: 28px;
+}
+
+.subscription__plan-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    padding-block: 19px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: var(--purple);
+    margin-top: 36px;
+    transition: all 0.3s ease; 
+}
+
+.subscription__plan-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(84, 84, 212, 0.3);
+}
